@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- No zooming: a game, and a double tap on a card must not zoom the page (it stuck zoomed in the iOS app). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>GALGA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+15&display=swap" rel="stylesheet" />
+    <!-- Korean (see i18n): only the Hangul a page uses is downloaded. -->
+    <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=Gothic+A1:wght@600;700;800&display=swap" rel="stylesheet" />
+    <!-- The loading screen, drawn before any script or stylesheet arrives (main.ts fills its bar, then takes it away). -->
+    <style>html,body{background:#000050;height:100%;margin:0}#boot{z-index:100;color:#f5f25e;background:radial-gradient(circle at 50% 46%,#1d1680 0,#000050 60%);flex-direction:column;justify-content:center;align-items:center;gap:22px;font-family:Futura,Futura PT,Century Gothic,Trebuchet MS,sans-serif;display:flex;position:fixed;inset:0}#boot b{letter-spacing:.32em;text-shadow:0 0 24px #f5f25e66;margin-left:.32em;font-size:44px;font-weight:700}#boot div{background:#ffffff1f;border-radius:3px;width:min(220px,60vw);height:6px;overflow:hidden}#boot i{height:100%;width:calc(4% + 96% * var(--p,0));background:#f5f25e;border-radius:3px;transition:width .25s ease-out;display:block}#boot span{letter-spacing:.3em;color:#b8b8ee;font-size:12px}</style>
+    <script type="module" crossorigin src="/galga2-play/assets/index-B31YQE0E.js"></script>
+    <link rel="stylesheet" crossorigin href="/galga2-play/assets/index-NL8ZWs9u.css">
+  </head>
+  <body>
+    <div id="boot"><b>GALGA</b><div><i></i></div><span>LOADING</span></div>
+    <div id="app"></div>
+  </body>
+</html>

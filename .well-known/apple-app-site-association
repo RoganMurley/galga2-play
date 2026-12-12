@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["2LBWYQ459J.com.roganmurley.galga"],
+        "components": [
+          { "/": "/", "#": "/play/custom/*", "comment": "a friend's room" },
+          { "/": "/", "#": "/spec/*", "comment": "watching a room" }
+        ]
+      }
+    ]
+  }
+}
